@@ -5,6 +5,14 @@ With **15+ years across defense, fintech, and B2B SaaS**, I have had the privile
 
 My aim is to give teams the tools, knowledge, and workflows to turn *"we need to be more secure"* into a working process that doesn't annoy anyone. Whether I'm architecting a Security Operations program from the ground up, building security awareness culture, negotiating Works Council approvals for privacy-preserving AI detection, or jumping into high-priority escalations, I focus on balancing **people, privacy, and automation**.
 
+Core Focus Areas:
+• Security Operations (SecOps) & Threat Detection Engineering
+• Security Awareness, Phishing Resilience & Security Culture
+• Incident Response & MITRE ATT&CK-Aligned Workflows
+• Multi-Framework Compliance (DORA, GDPR, LGPD, PCI-DSS) & Works Council Collaboration
+• Cloud & Endpoint Security (CrowdStrike, Wiz, AWS, Entra ID)
+• AI Governance & Automated Triage
+
 ---
 
 #### 🛠️ What I'm Working On
