@@ -74,40 +74,25 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 
 ### 🛠️ Technologies I've Worked With
 
-**Security, SIEM & EDR**
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+**Security, SIEM & EDR**  
+![CrowdStrike](https://shields.io)
+![Wiz](https://shields.io)
+![MITRE ATT&CK](https://shields.io)
+![FortiGate](https://shields.io)
+![Cloudflare](https://shields.io)
 
-**Cloud, Identity & Infrastructure**
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+**Cloud, Identity & Infrastructure**  
+![AWS](https://shields.io)
+![Microsoft Entra ID](https://shields.io)
+![Microsoft Intune](https://shields.io)
+![Google Workspace](https://shields.io)
+![Linux](https://shields.io)
 
-**Scripting, AI & Automation**
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+**Scripting, AI & Automation**  
+![Python](https://shields.io)
+![AI Governance](https://shields.io)
+![SOAR](https://shields.io)
+![Notion](https://shields.io)
 
 ---
 
