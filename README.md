@@ -65,9 +65,9 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 
 **Security, SIEM & EDR**  
 ![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge&logo=crowdstrike&logoColor=white)
-![Wiz](https://shields.io)
-![MITRE ATT&CK](https://shields.io)
-![FortiGate](https://shields.io)
+![Wiz](https://img.shields.io/badge/Wiz_Security-0052FF?style=for-the-badge&logo=icloud&logoColor=white )
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=for-the-badge&logo=target&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Cloudflare](https://shields.io)
 
 **Cloud, Identity & Infrastructure**  
@@ -87,6 +87,6 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 
 ### 📬 Reach Out
 <p align="left">
-  <a href="https://linkedin.com"><img alt="LinkedIn" src="https://shields.io" /></a>
+  <a href="https://linkedin.com"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
