@@ -54,32 +54,22 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 
 | Project | Description | Stack / Focus |
 | :--- | :--- | :--- |
-| **[First 24 Hours Recovery Manual]([https://github.com]*https://github.com/Crods-git/first-24-hours-recovery-manual)** | Consumer account recovery guide paired with an empathetic SecOps support playbook. | Incident Response, Security Awareness, Customer Trust |
+| **[First 24 Hours Recovery Manual](https://github.com)** | Consumer account recovery guide paired with an empathetic SecOps support playbook. | Incident Response, Security Awareness, Customer Trust |
 | **Privacy-Preserving AI Triage Pilot** *(In Progress)* | Python prototype for automated PII redaction and alert enrichment under GDPR. | Python, SecOps, AI Governance, GDPR |
 | **MITRE ATT&CK Playbook & IOC Hub** *(In Progress)* | Standardized response playbooks mapped to ATT&CK with automated IOC formatting. | MITRE ATT&CK, Threat Intel, Python |
 | **DORA & NIST CSF 2.0 Compliance Kit** *(In Progress)* | Control mapping and executive KPIs for reporting endpoint and network visibility. | DORA, NIST CSF 2.0, Governance |
-
-
----
-
-### 📚 Projects & Learning Hub
-*An evolving hub of projects, resources, and write-ups.*
-
-| Title | Description | Stack / Focus |
-| :--- | :--- | :--- |
-| *Project 1* | *Brief description of your project or lab* | `SIEM` `SOAR` `Python` |
-| *Project 2* | *Brief description of your project or lab* | `AI` `MITRE ATT&CK` |
 
 ---
 
 ### 🛠️ Technologies I've Worked With
 
 **Security, SIEM & EDR**  
-![CrowdStrike](https://shields.io)
-![Wiz](https://shields.io)
-![MITRE ATT&CK](https://shields.io)
-![FortiGate](https://shields.io)
-![Cloudflare](https://shields.io)
+!CrowdStrike: img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge&logo=crowdstrike&logoColor=white (put https:// in front)
+!Wiz: img.shields.io/badge/Wiz_Security-0052FF?style=for-the-badge&logo=icloud&logoColor=white (put https:// in front)
+• MITRE ATT&CK: img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=for-the-badge&logo=target&logoColor=white (put https:// in front)
+• Python: img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white (put https:// in front)
+• LinkedIn (in Reach Out): img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white (put https:// in front)
+
 
 **Cloud, Identity & Infrastructure**  
 ![AWS](https://shields.io)
