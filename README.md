@@ -54,7 +54,7 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 
 | Project | Description | Stack / Focus |
 | :--- | :--- | :--- |
-| **[First 24 Hours Recovery Manual](https://github.com)** | Consumer account recovery guide paired with an empathetic SecOps support playbook. | Incident Response, Security Awareness, Customer Trust |
+| **[First 24 Hours Recovery Manual]([https://github.com]*https://github.com/Crods-git/first-24-hours-recovery-manual)** | Consumer account recovery guide paired with an empathetic SecOps support playbook. | Incident Response, Security Awareness, Customer Trust |
 | **Privacy-Preserving AI Triage Pilot** *(In Progress)* | Python prototype for automated PII redaction and alert enrichment under GDPR. | Python, SecOps, AI Governance, GDPR |
 | **MITRE ATT&CK Playbook & IOC Hub** *(In Progress)* | Standardized response playbooks mapped to ATT&CK with automated IOC formatting. | MITRE ATT&CK, Threat Intel, Python |
 | **DORA & NIST CSF 2.0 Compliance Kit** *(In Progress)* | Control mapping and executive KPIs for reporting endpoint and network visibility. | DORA, NIST CSF 2.0, Governance |
