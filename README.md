@@ -1,55 +1,52 @@
+### Hi there 👋
+
+#### 👨‍💼 About Me
+With **15+ years across defense, fintech, and B2B SaaS**, I have had the privilege of building and leading security teams that implement **people-first processes**—ones that are resilient, scalable, and respect privacy. 
+
+My aim is to give teams the tools, knowledge, and workflows to turn *"we need to be more secure"* into a working process that doesn't annoy anyone. Whether I'm architecting a Security Operations program from the ground up, building security awareness culture, negotiating Works Council approvals for privacy-preserving AI detection, or jumping into high-priority escalations, I focus on balancing **people, privacy, and automation**.
 
 ---
-Hi there 👋,
 
-👨 About Me
-15+ years across defense, fintech, and B2B SaaS. I like being the person who turns "we need to be more secure" into a working process that doesn't annoy anyone. Currently at Doodle, owning the full stack:
-IT security operations, cyber security, AI governance, and multi-framework compliance.
+#### 🛠️ What I'm Working On
+* **AI Governance Frameworks** (EU AI Act, agentic AI, MCP risk)
+* **NIST CSF 2.0** board-level reporting & practical compliance
+* **Security Awareness & Phishing Resilience** workflows that stick
+* **A home monitoring network** *(because I can't stop)*
 
-🛠️ I'm currently working on:
-- AI governance framework (EU AI Act, agentic AI, MCP risk)
-- NIST CSF 2.0 board-level reporting
-- Onboarding experience (the CEO's favourite topic)
-- A home monitoring network (because I can't stop)
+#### 📚 What I'm Learning
+* macOS Malware Detection & Response
+* SSE / CASB architecture (Netskope)
+* AI workflow automation for Security Operations
 
-📚 I'm currently learning about:
-- MacOS Malware Detection & Response
-- SSE/CASB architecture (Netskope)
-- AI workflow automation for security ops
+#### 🔭 In My Free Time
+* 🥾 Hiking
+* 🍳 Cooking *(like a pro, allegedly)*
+* 🔧 Building things I probably shouldn't need
 
-🔭 In my free time:
-- Hiking
-- Cooking (like a pro, allegedly)
-- Building things I shouldn't need
+📍 **Berlin** · 🗣️ **English & Spanish**
 
-📍 Berlin · English · Spanish
+---
 
 ### 🎯 Projects That Tell My Story
+The primary goal of my cybersecurity portfolio is to showcase projects that demonstrate a holistic understanding of security principles and the practical application of tools and methodologies to protect digital assets.
 
-<p align="left">
-The primary goal of my cybersecurity portfolio is to showcase projcets that demonstrate a holistic understanding of cybersecurity principles and the practical application of various tools and methodologies to protect digital assets..</p>
-  
-| Topic  | Goals |
-| --- | --- |
-| [Security Operations] | ISIEM-Driven Threat Detection with Automated SOAR Incident Response |
-| [Threat Management] | Development of Python scripts to automate repetitive tasks, enhancing efficiency in security operations. |
-| [AI & Automation] | Deployment of tools for detection and analysis, and implementation of AI Bot. |
-| [Assets & Compliance] | Implementation of cybersecurity frameworks to establish robust security controls and conduct thorough audits.
-| [Learning & Development]| Development of personal knowledge hub with digital notes, templates and response plans and continuous learning. |
+| Topic | Goals |
+| :--- | :--- |
+| **[Security Operations]** | SIEM-Driven Threat Detection with Automated SOAR Incident Response |
+| **[Threat Management]** | Development of Python scripts to automate repetitive tasks, enhancing efficiency in security operations |
+| **[AI & Automation]** | Deployment of tools for detection and analysis, and implementation of a privacy-preserving AI Triage Bot |
+| **[Assets & Compliance]** | Implementation of cybersecurity frameworks to establish robust security controls and conduct thorough audits |
+| **[Learning & Development]** | Development of a personal knowledge hub with digital notes, templates, response plans, and continuous learning |
 
 ---
 
 ### 📚 Projects & Learning Hub
+*An evolving hub of projects, resources, and write-ups.*
 
-<p align="left">
-  An evolving hub of projects, resources and write-ups.<br>
-</p>
-
-| Title  | Description |
-| --- | --- |
-| [Knowledge Base]| Markdown documents with structured response plans for phishing, ransomware, and insider threats. |
-| [Projects]| |
-| [Templates & Cheats]| |
+| Title | Description | Stack / Focus |
+| :--- | :--- | :--- |
+| *Project 1* | *Brief description of your project or lab* | `SIEM` `SOAR` `Python` |
+| *Project 2* | *Brief description of your project or lab* | `AI` `MITRE ATT&CK` |
 
 ---
 
@@ -96,4 +93,5 @@ The primary goal of my cybersecurity portfolio is to showcase projcets that demo
 </p>
 
 ---
+
 
