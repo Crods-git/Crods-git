@@ -36,15 +36,29 @@ Core Focus Areas:
 ---
 
 ### 🎯 Projects That Tell My Story
-The primary goal of my cybersecurity portfolio is to showcase projects that demonstrate a holistic understanding of security principles and the practical application of tools and methodologies to protect digital assets.
 
-| Topic | Goals |
+My cybersecurity portfolio highlights a balanced approach to security, combining technical execution, compliance, and human-centric design.
+
+| Topic | Focus & Impact |
 | :--- | :--- |
-| **[Security Operations]** | SIEM-Driven Threat Detection with Automated SOAR Incident Response |
-| **[Threat Management]** | Development of Python scripts to automate repetitive tasks, enhancing efficiency in security operations |
-| **[AI & Automation]** | Deployment of tools for detection and analysis, and implementation of a privacy-preserving AI Triage Bot |
-| **[Assets & Compliance]** | Implementation of cybersecurity frameworks to establish robust security controls and conduct thorough audits |
-| **[Learning & Development]** | Development of a personal knowledge hub with digital notes, templates, response plans, and continuous learning |
+| **[Security Awareness & Advocacy]** | People-first incident response manuals and empathetic support playbooks to build trust and empower users. |
+| **[Security Operations]** | SIEM threat detection, automated SOAR workflows, and MITRE ATT&CK alignment. |
+| **[AI & Governance]** | GDPR- and EU AI Act-compliant privacy-preserving AI alert triage pilots. |
+| **[Assets & Compliance]** | Translating technical security data into DORA, NIST CSF 2.0, and PCI-DSS board-level metrics. |
+
+---
+
+### 📚 Projects & Learning Hub
+
+*A curated collection of playbooks, automation scripts, and cybersecurity frameworks.*
+
+| Project | Description | Stack / Focus |
+| :--- | :--- | :--- |
+| **[First 24 Hours Recovery Manual](https://github.com)** | Consumer account recovery guide paired with an empathetic SecOps support playbook. | Incident Response, Security Awareness, Customer Trust |
+| **Privacy-Preserving AI Triage Pilot** *(In Progress)* | Python prototype for automated PII redaction and alert enrichment under GDPR. | Python, SecOps, AI Governance, GDPR |
+| **MITRE ATT&CK Playbook & IOC Hub** *(In Progress)* | Standardized response playbooks mapped to ATT&CK with automated IOC formatting. | MITRE ATT&CK, Threat Intel, Python |
+| **DORA & NIST CSF 2.0 Compliance Kit** *(In Progress)* | Control mapping and executive KPIs for reporting endpoint and network visibility. | DORA, NIST CSF 2.0, Governance |
+
 
 ---
 
