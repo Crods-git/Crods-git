@@ -64,12 +64,11 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 ### 🛠️ Technologies I've Worked With
 
 **Security, SIEM & EDR**  
-!CrowdStrike: img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge&logo=crowdstrike&logoColor=white (put https:// in front)
-!Wiz: img.shields.io/badge/Wiz_Security-0052FF?style=for-the-badge&logo=icloud&logoColor=white (put https:// in front)
-• MITRE ATT&CK: img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=for-the-badge&logo=target&logoColor=white (put https:// in front)
-• Python: img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white (put https:// in front)
-• LinkedIn (in Reach Out): img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white (put https:// in front)
-
+![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge&logo=crowdstrike&logoColor=white)
+![Wiz](https://shields.io)
+![MITRE ATT&CK](https://shields.io)
+![FortiGate](https://shields.io)
+![Cloudflare](https://shields.io)
 
 **Cloud, Identity & Infrastructure**  
 ![AWS](https://shields.io)
