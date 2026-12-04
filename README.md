@@ -78,7 +78,6 @@ My cybersecurity portfolio highlights a balanced approach to security, combining
 ![Linux](https://shields.io)
 
 **Scripting, AI & Automation**  
-![Python](https://shields.io)
 ![AI Governance](https://shields.io)
 ![SOAR](https://shields.io)
 ![Notion](https://shields.io)
