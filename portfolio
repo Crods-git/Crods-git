@@ -1,0 +1,29 @@
+
+
+1. Privacy-Preserving AI Alert Triage Pilot (SecOps & AI Governance)
+
+• What it is: A lightweight Python prototype demonstrating how an LLM or automated workflow can summarize and enrich security alerts (e.g., from CrowdStrike or AWS GuardDuty) while stripping Personally Identifiable Information (PII) before processing.
+• Why it fits: Directly mirrors your SumUp experience negotiating Works Council approvals and deploying AI triage under strict GDPR constraints.
+• Deliverables: A clean GitHub repo with sample sanitized alert payloads, a PII-redaction script, and a short architectural README explaining the compliance guardrails (GDPR / EU AI Act).
+
+2. MITRE ATT&CK Incident Response Playbook & IOC Hub (IR & Detection Engineering)
+
+• What it is: A structured repository of markdown incident response playbooks mapped to specific MITRE ATT&CK techniques, paired with a simple automation script for formatting and sharing Indicators of Compromise (IOCs).
+• Why it fits: Showcases the custom SecOps collaboration tool and analyst training workflows you built previously.
+• Deliverables: 3–4 standardized playbooks (e.g., phishing triage, suspicious cloud IAM activity, endpoint isolation) and a basic Python script that converts raw indicators into STIX/JSON or clean analyst briefs.
+
+3. DORA & NIST CSF 2.0 Practical Compliance Kit (Governance & Compliance)
+
+• What it is: A practical mapping template and executive reporting guide translating technical SecOps metrics (like your endpoint visibility and network monitoring improvements) into board-level risk indicators.
+• Why it fits: Highlights your ability to bridge technical execution with executive reporting and financial regulations like DORA and PCI-DSS.
+• Deliverables: A markdown matrix mapping technical controls to DORA/NIST CSF 2.0 requirements alongside a sample monthly SecOps KPI dashboard template.
+
+4. "First 24 Hours: Consumer Account & Device Recovery Manual" (Security Awareness & Advocacy)
+
+• What it is: A plain-language, step-by-step playbook for non-technical individuals who suspect an account takeover, phishing compromise, or identity theft.
+• Why it fits: It directly showcases your passion for people-first security, phishing resilience, and translating complex SecOps triage steps into accessible guidance that reduces panic.
+• Core Modules to Include:
+	1. Triage & Containment (Without Panic): How to isolate compromised accounts safely using a known-clean device, revoke active web sessions, and audit OAuth/third-party app permissions.
+	2. Identity & Credential Recovery: Step-by-step checklists for securing primary email accounts first, migrating to hardware security keys (like YubiKeys), and locking down SIM/carrier accounts against SIM-swapping.
+	3. Evidence Preservation & Support Escalation: Simple templates for documenting timestamps, headers, and unauthorized transactions so victims can communicate clearly and effectively with bank fraud departments, platform support teams, and local cybercrime reporting portals.
+	4. Post-Incident Hardening: A realistic, prioritized checklist (password managers, credit freezes, recovery code storage) that avoids overwhelming non-technical users.
